@@ -4,8 +4,9 @@ Replace the 30-pin dock connector on an iPod Classic (6th, 6.5th and 7th gen), i
 
 - **[V6 install guide (PDF)](guide/v6-install-guide.pdf)**: current kit. Step-by-step photos, pad map and test points.
 - **[v2 install guide (PDF)](guide/v2-install-guide.pdf)**: earlier kit. An illustrated two-page guide with test points for each model.
-- **[bezel/](bezel/)**: 3D-printable USB-C port bezels (STL):
-  - `ipod-classic-video-usbc-bezel.stl`: iPod Classic / Video
+- **[bezel/](bezel/)**: 3D-printable USB-C port bezels:
+  - iPod Classic / Video, V6.1 (current): [STL](bezel/ipod-classic-video-usbc-bezel-v6.1.stl) to print, [STEP](bezel/ipod-classic-video-usbc-bezel-v6.1.step) to edit
+  - `ipod-classic-video-usbc-bezel.stl`: iPod Classic / Video, earlier version
   - `ipod-mini-usbc-bezel.stl`: iPod mini
 
 The kit is sold on eBay. Questions: see [ipodmod.com](https://ipodmod.com).
